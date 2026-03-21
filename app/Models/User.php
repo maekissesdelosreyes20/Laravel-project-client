@@ -12,6 +12,8 @@ class User extends Authenticatable
 {
     use HasApiTokens, HasFactory, Notifiable;
 
+    public const PLACEHOLDER_AVATAR = 'images/placeholders/user-placeholder.svg';
+
     /**
      * The attributes that are mass assignable.
      *
@@ -48,6 +50,13 @@ class User extends Authenticatable
 
     public function media(){
         return $this->morphOne('App\Models\Media', 'mediaable');
+    }
+
+    public function avatarUrl(): string
+    {
+        $fallback = asset(static::PLACEHOLDER_AVATAR);
+
+        return $this->media?->url($fallback) ?? $fallback;
     }
 
     public function actionUsers(){

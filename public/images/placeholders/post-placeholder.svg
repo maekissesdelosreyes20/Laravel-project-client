@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="postTitle postDesc">
+  <title id="postTitle">Post image placeholder</title>
+  <desc id="postDesc">Shown when a post image is missing.</desc>
+  <defs>
+    <linearGradient id="postBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3f4f6" />
+      <stop offset="100%" stop-color="#d1d5db" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#postBg)" />
+  <rect x="360" y="165" width="480" height="300" rx="24" fill="#ffffff" opacity="0.95" />
+  <path d="M455 390l95-110 80 92 65-75 110 93H455z" fill="#9ca3af" />
+  <circle cx="545" cy="255" r="36" fill="#cbd5e1" />
+  <text x="600" y="530" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" fill="#4b5563">
+    Image unavailable
+  </text>
+</svg>

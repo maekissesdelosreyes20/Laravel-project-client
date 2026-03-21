@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="userTitle userDesc">
+  <title id="userTitle">User avatar placeholder</title>
+  <desc id="userDesc">Shown when a user avatar is missing.</desc>
+  <defs>
+    <linearGradient id="userBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="160" fill="url(#userBg)" />
+  <circle cx="160" cy="118" r="58" fill="#94a3b8" />
+  <path d="M67 269c18-54 56-82 93-82s75 28 93 82" fill="#94a3b8" />
+</svg>

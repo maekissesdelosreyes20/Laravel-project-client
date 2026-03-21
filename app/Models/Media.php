@@ -17,7 +17,13 @@ class Media extends Model
         return $this->morphTo();
     }
 
-    public function url(){
-        return Storage::url($this->path);
+    public function url(?string $fallback = null){
+        if (blank($this->path)) {
+            return $fallback;
+        }
+
+        return Storage::exists($this->path)
+            ? Storage::url($this->path)
+            : $fallback;
     }
 }

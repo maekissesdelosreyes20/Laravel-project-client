@@ -22,10 +22,11 @@ Post Now
 {{-- <i class='bx bxs-message-square-add'></i> --}}
 </h3>
 @forelse ($comments as $comment)
+@php($commentUser = $user->find($comment->users_id))
 <div class="col-sm-12 col-md-12 col-lg-12 mt-2 mb-3 p-2 border-bottom commentBody">
 <div class="user_Img d-flex justify-content-start align-items-center mb-2">
 <div class="user_DataPhoto">
-<img src="{{ $user->find($comment->users_id)->media->url() }}" alt="user_Photo">
+<img src="{{ $commentUser?->avatarUrl() ?? asset(\App\Models\User::PLACEHOLDER_AVATAR) }}" alt="{{ $commentUser?->name ?? 'User' }}">
 </div>
 <small class="ms-2 userName">
 {{ 

@@ -60,7 +60,7 @@ Out</a>
 </form>
 <li class="nav-item actionNav_Responsive">
 <div class="user_DataPhoto">
-<img src="{{ auth()->user()->media->url() }}" alt="user_Photo">
+<img src="{{ auth()->user()->avatarUrl() }}" alt="{{ auth()->user()->name }}">
 </div>
 </li>
 </ul>

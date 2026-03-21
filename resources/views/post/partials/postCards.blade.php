@@ -17,7 +17,7 @@ All
 @if (isset($post_By_Category))
 @foreach ($post_By_Category as $card)
 <div class="col">
-@postCard(['route'=>'posts.show', 'id'=>$card->id, 'media'=>$card->media, 'path' => $card->media->url(), 'title'=>$card->title, 
+@postCard(['route'=>'posts.show', 'id'=>$card->id, 'path' => $card->imageUrl(), 'title'=>$card->title,
 'content'=>$card->content, 'createdAt'=>$card->created_at->diffForHumans(), 'comments'=>$card->comments->count(), 'post' => $card])
 @endpostCard
 </div>
@@ -27,7 +27,7 @@ All
 @else
 @foreach ($posts_All as $card)
 <div class="col">
-@postCard(['route'=>'posts.show', 'id'=>$card->id, 'media'=>$card->media, 'path' => $card->media->url(), 'title'=>$card->title, 
+@postCard(['route'=>'posts.show', 'id'=>$card->id, 'path' => $card->imageUrl(), 'title'=>$card->title,
 'content'=>$card->content, 'createdAt'=>$card->created_at->diffForHumans(), 'comments'=>$card->comments->count(), 'post' => $card])
 @endpostCard
 </div>

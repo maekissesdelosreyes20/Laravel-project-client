@@ -15,6 +15,8 @@ class Posts extends Model
     protected $fillable = ['postImage', 'title', 'content', 'users_id'];
     use HasFactory;
 
+    public const PLACEHOLDER_IMAGE = 'images/placeholders/post-placeholder.svg';
+
     public function user(){
         return $this->belongsTo('App\Models\User', 'users_id');
     }
@@ -28,6 +30,13 @@ class Posts extends Model
 
     public function media(){
         return $this->morphOne('App\Models\Media', 'mediaable');
+    }
+
+    public function imageUrl(): string
+    {
+        $fallback = asset(static::PLACEHOLDER_IMAGE);
+
+        return $this->media?->url($fallback) ?? $fallback;
     }
 
     public function scopeLatest(Builder $query){

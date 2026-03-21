@@ -1,7 +1,7 @@
 <div class="card h-100 border" data-id="{{ $id }}">
 <div class="image-Img">
 <a href="{{ route("$route", [$id]) }}">
-<img src='@if ($media){{ $path }}@else{{ null }}@endif' class="card-img-top">
+<img src="{{ $path }}" class="card-img-top" alt="{{ $title }}">
 </a>
 </div>
 <div class="card-body">

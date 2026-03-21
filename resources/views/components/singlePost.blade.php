@@ -26,7 +26,7 @@
 </div>
 </div>
 <div class="col-lg-12 col-md-12 col-sm-12 mt-4 banner">
-<img src=@if ($posts->media){{ $posts->media->url() }}@else{{ null }}@endif alt="Demo_img">
+<img src="{{ $posts->imageUrl() }}" alt="{{ $posts->title }}">
 </div>
 
 <div class="col-lg-12 col-md-12 col-sm-12 mt-4 content">
@@ -39,5 +39,4 @@
 </div>
 </div>
 </div>
-
 
